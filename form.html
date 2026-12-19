@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 2 Form</title>
+    <style>
+        body{
+            font-family: calibri, arial;
+        }
+        label.inputbox{
+            display: inline-block;
+            width: 150px;
+            margin-left: 5px; 
+            margin-bottom: 5px;
+            margin-top: 5px;
+            font-weight: 600;
+        }
+        .inputarea{
+            width: 230px;
+            border: 4px solid #e67e22;
+            border-radius: 5px;
+        }
+        label.comment{
+            vertical-align: top;
+        }
+        .areacomment{
+            border-radius: 15px;
+            margin-top: 5px;
+        }
+        .radio2{
+            margin-left: 50px;
+        }
+        .gender{
+            font-weight: 700;
+        }
+        .gender span{
+            padding-left: 5px;
+        }
+        .femaletext{
+            margin-left: 8px;
+        }
+        .selectarea{
+            margin-left: 70px;
+            border: 2px solid #000;
+        }
+        .submitbutton{
+            margin-top: 15px;
+            margin-left: 155px;
+        }
+        .submitbutton input{
+            border: 4px solid #e67e22;
+            border-radius: 2px;
+            margin-left: 15px;
+            padding-top: 10px;
+            padding-left: 35px;
+            padding-right: 35px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <form action="">
+        <div>
+        <label for="text" class="inputbox">User Name:</label>
+        <input type="text" class="inputarea">
+        </div>
+
+        <div>
+        <label for="full name" class="inputbox">Full Name:</label>
+        <input type="text" class="inputarea">
+        </div>
+
+        <div>
+        <label for="password" class="inputbox">Password:</label>
+        <input type="password" class="inputarea">
+        </div>
+
+        <div>
+        <label for="re-password" class="inputbox">Re-type Password:</label>
+        <input type="password" class="inputarea">
+        </div>
+
+        <div class="gender">
+        <label for="gender" class="inputbox ">Gender:</label>
+        <input type="radio" checked class="radio1"><span>Male</span>
+        <input type="radio" checked class="radio2"><span class="femaletext">Female</span>
+        </div>
+
+        <div>
+        <label for="lanuage" class="inputbox">Language</label>
+        <select name="" id="" placeholder="English" class="selectarea">
+            <option value="">English</option>
+            <option value="">Bangla</option>
+            <option value="">Arabic</option>
+            <option value="">Japanese</option>
+        </select>
+        </div>
+
+        <div>
+        <label for="comment" class="inputbox comment">Comment:</label>
+        <textarea type="text" cols="30" rows="4" class="inputarea areacomment"></textarea>
+        </div>
+
+        <div class="submitbutton">
+        <input type="reset" value="Reset" class="rebtn">
+        <input type="submit" value="Submit" class="subbtn">
+        </div>
+
+
+
+
+    </form>
+</body>
+</html>

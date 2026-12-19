@@ -1,0 +1,18 @@
+body {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 17px;
+}
+
+.text {
+    font-family: Calibri, arial;
+
+}
+
+.boder {
+    border: 5px double black;
+    border-right: 5px solid black;
+    border-bottom: 5px solid black;
+    padding-right: 5px;
+    display: inline-block;
+
+}
